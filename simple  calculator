@@ -1,0 +1,29 @@
+#include<stdio.h>
+int main()
+{
+	int ch,a,b;
+	printf("\n MENU");
+	printf("\n 1.addition(+), 2.subtraction(-), 3.multiplication(*), 4.division(/), 5.modulo(%), 6.square");
+	printf("\n enter two  numbers: ");
+	scanf("%d%d",&a,&b);
+	printf("\n enter your choice(1-6):");
+	scanf("%d",&ch);
+	switch(ch)
+	{
+		case 1: printf("\n addition:%d",a+b);
+				break;
+		case 2: printf("\n subtraction:%d",a-b);
+				break;
+		case 3: printf("\n multiplication:%d",a*b);
+				break;
+		case 4: printf("\n division:%d",a/b);
+				break;
+		case 5: printf("\n modulo:%d",a%b);
+				break;
+		case 6: printf("\n square:%d",(a*a)+(b*b)+(2*a*b));
+				break;
+		default: printf("error");
+		
+	}
+	return 0;
+}
